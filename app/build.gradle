@@ -54,4 +54,6 @@ dependencies {
     implementation 'com.google.firebase:firebase-auth:21.+'
 }
 
-
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
